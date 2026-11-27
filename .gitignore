@@ -1,0 +1,6 @@
+*.class
+*.ppk
+*.pem
+__pycache__/
+*.pyc
+.env
